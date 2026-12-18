@@ -1,76 +1,322 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="ml">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#071a34">
-<title>IOE Consortium LLP | Management Committee Handbook 2026–27</title>
-<style>
-:root{--n:#071a34;--n2:#10365e;--g:#d8ad50;--g2:#f5dfa2;--ink:#17263b;--muted:#647184;--paper:#fffdf8;--line:#e8dfca}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#eef1f5;color:var(--ink);font:15px/1.65 Inter,"Segoe UI",Arial,sans-serif}
-header{position:sticky;top:0;z-index:10;background:rgba(7,26,52,.97);color:white;border-bottom:1px solid #8b6c2d}
-.head{max-width:1400px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:15px}
-.brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border:1px solid var(--g);border-radius:12px;display:grid;place-items:center;color:var(--g2);font-weight:900}
-.brand b{letter-spacing:.1em}.brand small{display:block;color:#d6dfeb;letter-spacing:.2em;font-size:10px}
-button,.button{cursor:pointer;border:1px solid #c7a45a;border-radius:9px;padding:9px 14px;background:transparent;color:white;font-weight:700}.goldbtn{background:linear-gradient(135deg,#f4df9f,#c89b3d);color:#14243a;border:0}
-.wrap{max-width:1400px;margin:auto;padding:24px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px}
-nav{position:sticky;top:82px;height:calc(100vh - 105px);overflow:auto;background:var(--n);border-radius:16px;padding:16px;color:white}
-nav h4{color:var(--g2);letter-spacing:.15em;text-transform:uppercase;font-size:11px;padding:0 10px}
-nav a{display:flex;gap:10px;align-items:center;padding:9px 10px;margin:3px 0;border-radius:8px;color:#e0e7f0;font-size:13px}
-nav a span{color:var(--g2);border:1px solid #9d7c39;border-radius:6px;padding:1px 6px;font-size:11px}nav a:hover,nav a.active{background:#ffffff18;color:white}
-main{min-width:0}.hero{background:radial-gradient(circle at 90% 15%,#214c76 0,transparent 35%),linear-gradient(120deg,#06152b,#10365e 65%,#071a34);color:white;border-radius:20px;padding:clamp(30px,5vw,65px);min-height:360px;position:relative;overflow:hidden}
-.hero:after{content:"";position:absolute;width:380px;height:380px;border:1px solid #e7c46b55;border-radius:50%;right:-100px;top:-170px;box-shadow:0 0 0 45px #e7c46b10,0 0 0 95px #e7c46b09}
-.hero>*{position:relative;z-index:1}.eyebrow{color:var(--g2);font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:12px}
-h1{font:clamp(36px,5vw,60px)/1.08 Georgia,serif;margin:18px 0}.hero p{color:#dce5ef;max-width:700px;font-size:17px}.rule{height:3px;width:100px;background:var(--g);margin:24px 0}
-.pills{display:flex;gap:9px;flex-wrap:wrap;margin-top:25px}.pills span{border:1px solid #e8cf8b88;border-radius:30px;padding:6px 12px;color:#f6e8bf;font-size:12px;font-weight:700}
-section{scroll-margin-top:85px;margin-top:24px;background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 8px 25px #10243a0c}
-.sh{display:flex;gap:14px;align-items:center;padding:20px 24px;background:linear-gradient(100deg,#fff8e8,#fff);border-bottom:1px solid var(--line)}
-.num{width:44px;height:44px;flex:0 0 44px;display:grid;place-items:center;border-radius:11px;background:linear-gradient(135deg,#f7e4ac,#c99c40);font-weight:900;color:#15243a}
-h2{font:26px/1.2 Georgia,serif;color:var(--n);margin:0 0 4px}.sh p{margin:0;color:var(--muted);font-size:13px}
-.body{padding:24px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.three{grid-template-columns:repeat(3,minmax(0,1fr))}
-.card{border:1px solid var(--line);border-radius:12px;padding:16px;background:white}.soft{background:#f8f3e7}
-h3{font-size:16px;color:var(--n2);margin:0 0 9px}p{margin:0 0 10px}.card p:last-child{margin-bottom:0}
-ul{padding-left:20px;margin:8px 0}li{padding:3px 0}li::marker{color:#b98b2f}
-table{width:100%;border-collapse:collapse;min-width:620px;font-size:13px}th{background:var(--n2);color:white;text-align:left;padding:11px}td{padding:10px 11px;border-bottom:1px solid #eae5da;vertical-align:top}tr:nth-child(even) td{background:#faf8f2}
-.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:11px}.note{border-left:4px solid var(--g);background:#fbf4e2;padding:14px 17px;border-radius:0 9px 9px 0;margin-top:15px;font-size:14px}
-.insts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.inst{border:1px solid var(--line);border-radius:11px;padding:14px;background:white}.inst small{color:#a77b26;font-weight:900;letter-spacing:.15em}.inst b{display:block;color:var(--n2);line-height:1.3;margin:5px 0}.inst p{font-size:12px;color:var(--muted);margin:0}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.steps div{background:#f7f0df;border:1px solid #e5d4a9;border-radius:10px;padding:13px;text-align:center;font-size:13px;font-weight:700}.steps strong{display:block;font-size:22px;color:#a77b26}
-.org{display:grid;gap:9px;max-width:720px;margin:auto;text-align:center}.node{background:var(--n2);color:white;padding:12px;border-radius:9px;font-weight:700}.node.gold{background:linear-gradient(120deg,#f1d990,#c99b3d);color:#18273b}.arrow{text-align:center;color:#b88a2d;font-size:21px;line-height:1}.branches{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
-.tag{display:inline-block;background:#fff2cd;border:1px solid #e5cc83;color:#7a5b20;border-radius:6px;padding:4px 8px;font-size:10px;text-transform:uppercase;letter-spacing:.08em;font-weight:900}
-footer{background:var(--n);color:#dce5ef;border-radius:14px;padding:22px;text-align:center;margin:24px 0 10px;font-size:12px}footer b{color:var(--g2);letter-spacing:.14em}
-#top{position:fixed;right:20px;bottom:20px;border:0;border-radius:50%;width:44px;height:44px;background:var(--g);color:var(--n);font-size:20px}
-@media(max-width:950px){.wrap{grid-template-columns:1fr}.side{display:none;position:fixed;z-index:15;top:72px;left:12px;right:12px;height:calc(100vh - 85px)}.side.open{display:block}.menu{display:inline-block!important}.insts{grid-template-columns:repeat(2,1fr)}}
-.menu{display:none}
-@media(max-width:620px){.head{padding:9px 12px}.brand b{font-size:12px}.brand small{font-size:8px}.logo{width:39px;height:39px}.wrap{padding:12px}.hero{padding:28px 21px;min-height:0}.hero p{font-size:14px}.sh{padding:16px}.body{padding:16px}.grid,.three{grid-template-columns:1fr}.insts{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.branches{grid-template-columns:1fr}h2{font-size:22px}}
-@media print{@page{size:A4;margin:12mm}body{background:white;font-size:10pt}.head,nav,#top,.actions{display:none!important}.wrap{display:block;padding:0}.hero{background:#071a34!important;print-color-adjust:exact;-webkit-print-color-adjust:exact;min-height:0;padding:22mm 14mm}section{break-before:page;box-shadow:none;margin-top:0;break-inside:avoid}.sh{padding:12px}.body{padding:14px}.card,.inst{break-inside:avoid}footer{background:#071a34!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
-</style></head>
-<body>
-<header><div class="head"><div class="brand"><div class="logo">IOE</div><div><b>IOE CONSORTIUM LLP</b><small>LEARN. GROW. TOGETHER.</small></div></div><div class="actions"><button class="menu" id="menu">☰ Contents</button><button onclick="window.print()">Print / Save PDF</button><a class="button goldbtn" href="#s12">Declaration</a></div></div></header>
-<div class="wrap">
-<nav class="side" id="side"><h4>Handbook contents · 2026–27</h4>
-<a class="active" href="#cover"><span>00</span>Overview</a>
-<a href="#s1"><span>01</span>Introduction & Purpose</a><a href="#s2"><span>02</span>Vision & Mission</a><a href="#s3"><span>03</span>Organization Structure</a><a href="#s4"><span>04</span>Central Committee</a><a href="#s5"><span>05</span>Roles & Responsibilities</a><a href="#s6"><span>06</span>Nine Institutions</a><a href="#s7"><span>07</span>Workforce Structure</a><a href="#s8"><span>08</span>Recruitment Policy</a><a href="#s9"><span>09</span>Salary & Incentives</a><a href="#s10"><span>10</span>Meetings & Monitoring</a><a href="#s12"><span>12</span>Authority & Declaration</a></nav>
-<main>
-<div class="hero" id="cover"><div class="eyebrow">Official institutional governance framework</div><h1>Central Institutional<br>Management Committee</h1><div class="rule"></div><p><b>Management Committee Handbook 2026–27</b></p><p>A unified governance and administrative framework for nine specialized institutions under IOE Consortium LLP.</p><div class="pills"><span>12-Section Handbook</span><span>Academic Year 2026–27</span><span>Premium Navy & Gold Edition</span></div></div>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IOE NSSET 2026–27 | National Skill Scholarship Entrance Test</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans + Noto Sans Malayalam -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0f172a',
+            royal: '#1d4ed8',
+            surface: '#f8fafc'
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Malayalam"', 'sans-serif'],
+            ml: ['"Noto Sans Malayalam"', '"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Malayalam', sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      scroll-behavior: smooth;
+    }
+    @keyframes ticker {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .ticker-track {
+      display: flex;
+      width: max-content;
+      animation: ticker 34s linear infinite;
+    }
+    .ticker-track:hover {
+      animation-play-state: paused;
+    }
+    .custom-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+    .custom-scroll::-webkit-scrollbar-track { background: #f1f5f9; }
+    .custom-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #ffffff !important; }
+      .print-card { box-shadow: none !important; border: 1px solid #0f172a !important; }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-100 selection:text-blue-900">
 
-<section id="s1"><div class="sh"><div class="num">01</div><div><h2>Introduction & Purpose of the Committee</h2><p>A coordinated framework for institutional governance and delivery.</p></div></div><div class="body"><div class="grid"><article class="card"><h3>Introduction</h3><p>IOE Consortium LLP is a multi-institutional education and skill development group committed to quality education, industry-relevant training and future-ready professional skills. A Central Institutional Management Committee (CIMC) is proposed to support governance, academic quality, operational efficiency and unified growth.</p></article><article class="card soft"><h3>Purpose</h3><p>Provide strategic leadership, administrative coordination and academic oversight for all nine institutions, supporting standardized policies, quality implementation and sustainable development.</p></article></div><h3 style="margin-top:20px">Key Functions</h3><div class="grid three"><div class="card"><h3>Governance & Policy</h3><p>Coordinate institutional policy implementation.</p></div><div class="card"><h3>Academic Oversight</h3><p>Support curriculum, faculty coordination and learning standards.</p></div><div class="card"><h3>Administration</h3><p>Promote consistent operational practices.</p></div><div class="card"><h3>Performance</h3><p>Review progress, targets and performance indicators.</p></div><div class="card"><h3>Quality Assurance</h3><p>Encourage documentation and continuous improvement.</p></div><div class="card"><h3>Growth & Collaboration</h3><p>Strengthen partnerships and institutional development.</p></div></div><div class="note"><b>Scope:</b> Applies to all nine institutions and their academic, administrative, financial, examination, student-support and operational activities.</div></div></section>
+  <!-- Toast Container -->
+  <div id="toast-container" class="no-print fixed bottom-5 right-5 z-[100] flex flex-col gap-2 max-w-sm w-full px-4 pointer-events-none"></div>
 
-<section id="s2"><div class="sh"><div class="num">02</div><div><h2>Vision, Mission & Management Objectives</h2><p>Shared direction and values for the institutional group.</p></div></div><div class="body"><div class="grid"><div class="card soft"><h3>Our Vision</h3><p>To be a leading multi-institutional education and skill development group empowering individuals with knowledge, skills and future-ready competencies for a better society and sustainable workforce.</p></div><div class="card"><h3>Our Mission</h3><ul><li>Deliver industry-relevant, high-quality education and skill programs.</li><li>Ensure effective and unified institutional governance.</li><li>Create career and entrepreneurship opportunities.</li><li>Promote innovation, technology and lifelong learning.</li><li>Contribute to individual, community and national development.</li></ul></div></div><h3 style="margin-top:20px">Management Objectives</h3><div class="grid three"><div class="card"><h3>Academic Excellence</h3><p>Maintain high academic standards and outcome-based learning.</p></div><div class="card"><h3>Operational Efficiency</h3><p>Streamline administration and service delivery.</p></div><div class="card"><h3>Growth & Sustainability</h3><p>Support responsible long-term institutional growth.</p></div><div class="card"><h3>Student Success</h3><p>Improve learner experience and career progression.</p></div><div class="card"><h3>Partnerships</h3><p>Build links with industry and education partners.</p></div><div class="card"><h3>Digital Innovation</h3><p>Encourage modern digital platforms and technology.</p></div></div><div class="note"><b>Core values:</b> Integrity · Quality · Inclusivity · Accountability · Innovation · Collaboration · Social Responsibility</div></div></section>
+  <!-- Live Notification Ticker -->
+  <div class="no-print bg-navy text-white text-xs py-2 overflow-hidden border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 flex items-center gap-3">
+      <span class="shrink-0 inline-flex items-center gap-1.5 bg-amber-500 text-slate-950 font-bold px-2.5 py-0.5 rounded-full text-[11px] uppercase tracking-wider">
+        <span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span>
+        Live
+      </span>
+      <div class="overflow-hidden w-full">
+        <div id="live-ticker" class="ticker-track gap-12 whitespace-nowrap text-slate-200 font-medium"></div>
+      </div>
+    </div>
+  </div>
 
-<section id="s3"><div class="sh"><div class="num">03</div><div><h2>Organizational Structure & Hierarchy</h2><p>Governance, executive leadership and institutional reporting.</p></div></div><div class="body"><div class="org"><div class="node">Designated Partners / Authorized LLP Management</div><div class="arrow">↓</div><div class="node gold">Principal / Group Head</div><div class="arrow">↓</div><div class="node">Central Institutional Management Committee · 7 Members</div><div class="arrow">↓</div><div class="node gold">Nine Institutional Heads / Coordinators</div><div class="arrow">↓</div><div class="branches"><div class="node">Academic & Faculty Teams</div><div class="node">Admission & Student Services</div><div class="node">Technical & Operations Teams</div></div></div><h3 style="margin-top:22px">Seven-Member Central Committee</h3><div class="tbl"><table><tr><th>No.</th><th>Designation</th><th>Function</th></tr><tr><td>01</td><td>Principal / Group Head</td><td>Chair; overall operational leadership</td></tr><tr><td>02</td><td>Head of Academic Affairs</td><td>Academic planning and quality</td></tr><tr><td>03</td><td>Administration Officer</td><td>Administration and operations</td></tr><tr><td>04</td><td>Head of Admission & Marketing</td><td>Admissions and outreach</td></tr><tr><td>05</td><td>Finance & Accounts Officer</td><td>Accounts and financial reporting</td></tr><tr><td>06</td><td>Examination & Quality Controller</td><td>Assessment and quality processes</td></tr><tr><td>07</td><td>Head of Student Affairs & Placement</td><td>Student support and placement</td></tr></table></div><div class="note">The nine Institutional Heads / Coordinators are additional to the seven core committee members. Statutory, legal and reserved financial powers remain with authorized LLP representatives.</div></div></section>
+  <!-- Sticky Header -->
+  <header class="no-print sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <!-- Brand -->
+      <button onclick="switchView('main')" class="flex items-center gap-3 text-left shrink-0">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-navy to-royal flex items-center justify-center text-white font-extrabold text-sm tracking-tight shadow-sm">
+          IOE
+        </div>
+        <div class="leading-tight">
+          <div class="font-extrabold text-navy text-sm sm:text-base tracking-tight">IOE NSSET <span class="text-royal">2026–27</span></div>
+          <div class="text-[11px] text-slate-500 font-medium">IOE Consortium LLP • ISO 9001:2015</div>
+        </div>
+      </button>
 
-<section id="s4"><div class="sh"><div class="num">04</div><div><h2>Central Management Committee – 7 Members</h2><p>Proposed central leadership team for the nine institutions.</p></div></div><div class="body"><div class="card soft"><h3>01 · Principal / Group Head — Chair</h3><p>Overall leadership, strategic direction, unified management, performance monitoring and committee coordination.</p></div><div class="grid" style="margin-top:14px"><div class="card"><h3>02 · Head of Academic Affairs</h3><p>Academic activities, curriculum, faculty coordination, schedules and quality assurance.</p></div><div class="card"><h3>03 · Administration Officer</h3><p>Staff administration, office systems, records, infrastructure and operational support.</p></div><div class="card"><h3>04 · Head of Admission & Marketing</h3><p>Admission planning, counselling, outreach, branding and enrolment.</p></div><div class="card"><h3>05 · Finance & Accounts Officer</h3><p>Fee collection, accounts, payments, budgeting and financial reports.</p></div><div class="card"><h3>06 · Examination & Quality Controller</h3><p>Examination schedules, assessments, results, certification and quality reviews.</p></div><div class="card"><h3>07 · Head of Student Affairs & Placement</h3><p>Student welfare, mentoring, grievances, internships and placement support.</p></div></div></div></section>
+      <!-- Desktop Nav -->
+      <nav class="hidden lg:flex items-center gap-1 text-sm font-semibold text-slate-600">
+        <a href="#categories" onclick="switchView('main')" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-navy transition">Categories</a>
+        <a href="#fees" onclick="switchView('main')" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-navy transition">Fee &amp; Scholarships</a>
+        <a href="#notifications" onclick="switchView('main')" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-navy transition">Notifications</a>
+        <button onclick="switchView('student')" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-navy transition flex items-center gap-1.5">
+          <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+          Student Portal
+        </button>
+        <button onclick="switchView('admin')" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-navy transition flex items-center gap-1.5">
+          <i data-lucide="shield-check" class="w-4 h-4"></i>
+          Admin
+        </button>
+        <button onclick="openRegisterModal(categories[0].id)" class="ml-3 px-5 py-2.5 rounded-xl bg-royal hover:bg-blue-800 text-white font-bold shadow-sm transition flex items-center gap-1.5">
+          Register Now
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </nav>
 
-<section id="s5"><div class="sh"><div class="num">05</div><div><h2>Designation-wise Roles & Responsibilities</h2><p>Functional responsibilities and operating scope.</p></div></div><div class="body"><div class="tbl"><table><tr><th>Designation</th><th>Key responsibilities</th><th>Operational scope</th></tr><tr><td>Principal / Group Head</td><td>Leadership, governance, operational plans, performance review and committee meetings.</td><td>Operational decisions within delegated authority; refer major proposals to management.</td></tr><tr><td>Academic Affairs</td><td>Curricula, academic calendar, faculty coordination and learning outcomes.</td><td>Academic planning and quality recommendations.</td></tr><tr><td>Administration Officer</td><td>Daily operations, staff, records, infrastructure and compliance documentation.</td><td>Administrative coordination within approved policies.</td></tr><tr><td>Admission & Marketing</td><td>Admission strategy, counselling, campaigns, outreach and enrolment tracking.</td><td>Admission and promotional planning under approved policy.</td></tr><tr><td>Finance & Accounts</td><td>Fee collection, accounts, budgets, statements and audit support.</td><td>Routine financial operations within approved limits.</td></tr><tr><td>Examination & Quality</td><td>Exam planning, assessment, results, certification and quality audits.</td><td>Examination administration and quality monitoring.</td></tr><tr><td>Student Affairs & Placement</td><td>Welfare, mentoring, internships, placements and grievance handling.</td><td>Student services within approved policy.</td></tr></table></div><div class="note"><b>Shared responsibilities:</b> Policy implementation · Performance monitoring · Inter-department coordination · Compliance · Periodic review and reporting · Continuous improvement.</div></div></section>
+      <!-- Mobile Controls -->
+      <div class="flex lg:hidden items-center gap-2">
+        <button onclick="openRegisterModal(categories[0].id)" class="px-3 py-1.5 rounded-lg bg-royal text-white text-xs font-bold">
+          Register
+        </button>
+        <button onclick="toggleMobileMenu()" class="p-2 rounded-lg border border-slate-200 text-slate-700" aria-label="Menu">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
 
-<section id="s6"><div class="sh"><div class="num">06</div><div><h2>Nine Institutional Heads & Department Structure</h2><p>Each specialized institution is led by an Institutional Head / Coordinator.</p></div></div><div class="body"><div class="insts">
-<div class="inst"><small>01</small><b>IOE School of AI & Future Tech</b><p>AI, machine learning, automation, robotics and future technologies.</p></div>
-<div class="inst"><small>02</small><b>IOE Institute of Data & Analytics</b><p>Data analytics, business intelligence, data science and visualization.</p></div>
-<div class="inst"><small>03</small><b>IOE Academy of Cloud & Infrastructure</b><p>Cloud computing, DevOps, networking and IT infrastructure.</p></div>
-<div class="inst"><small>04</small><b>IOE Cyber Defense & Security Academy</b><p>Cybersecurity, ethical hacking, risk management and digital safety.</p></div>
-<div class="inst"><small>05</small><b>IOE School of Coding & App Engineering</b><p>Programming, web and mobile apps, software engineering.</p></div>
-<div class="inst"><small>06</small><b>IOE Institute of Management & Healthcare</b><p>Management, healthcare administration, medical coding and allied health skills.</p></div>
-<div class="inst"><small>07</small><b>IOE Academy of Design & Media</b><p>Graphic design, UI/UX, video production, animation and digital media.</p></div>
-<div class="inst"><small>08</small><b>IOE School of Growth & Digital Commerce</b><p>Digital marketing, e-commerce, branding and business growth.</p></div>
-<div class="inst"><small>09</small><b>IOE Academy of Finance & Corporate Studies</b><p>Accounting, finance, corporate management, HR and entrepreneurship.</p></div></div><h3 style="margin-top:22px">Department Structure Within Each Institution</h3><div class="grid three"><div class="card"><h3>Academic Coordination</h3><p>Curriculum, classes and faculty.</p></div><div class="card"><h3>Admission & Student Services</h3><p>Enquiries, admissions and learner support.</p></div><div class="card"><h3>Technical / Lab Operations</h3><p>Labs, tools and practical training.</p></div><div class="card"><h3>Examination & Assessment</h3><p>Tests, evaluations and records.</p></div><div class="card"><h3>Placement & Industry Linkage</h3><p>Internships and career support.</p></div><div class="card"><h3>Administration & Operations</h3><p>Scheduling, records and logistics.</p></div></div><div class="note">Institutional Heads / Coordinators report to the Principal / Group Head and coordinate with central committee members on functional matters.</div></div></section>
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-3 space-y-1 text-sm font-semibold text-slate-700">
+      <a href="#categories" onclick="switchView('main'); toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg hover:bg-slate-100">10 Categories (കാറ്റഗറികൾ)</a>
+      <a href="#fees" onclick="switchView('main'); toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg hover:bg-slate-100">Fee &amp; Scholarships (ഫീസ് &amp; സ്കോളർഷിപ്പ്)</a>
+      <a href="#notifications" onclick="switchView('main'); toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg hover:bg-slate-100">Notifications (നോട്ടിഫിക്കേഷൻ)</a>
+      <button onclick="switchView('student'); toggleMobileMenu()" class="w-full text-left py-2.5 px-3 rounded-lg hover:bg-slate-100 flex items-center gap-2">
+        <i data-lucide="graduation-cap" class="w-4 h-4 text-royal"></i> Student Login Portal
+      </button>
+      <button onclick="switchView('admin'); toggleMobileMenu()" class="w-full text-left py-2.5 px-3 rounded-lg hover:bg-slate-100 flex items-center gap-2">
+        <i data-lucide="shield-check" class="w-4 h-4 text-navy"></i> Admin Control Panel
+      </button>
+    </div>
+  </header>
 
-<section id="s7"><div class="sh"><div class="num">07</div><div><h2>Supporting Staff & Workforce Structure</h2><p>Operational teams supporting academic, student and administrative services.</p></div>
+  <!-- ==================== MAIN VIEW ==================== -->
+  <main id="view-main">
+
+    <!-- Executive Hero Section -->
+    <section class="relative overflow-hidden bg-navy text-white py-16 sm:py-24">
+      <div class="absolute inset-0 opacity-15 pointer-events-none" style="background-image: radial-gradient(#60a5fa 1px, transparent 1px); background-size: 32px 32px;"></div>
+      <div class="absolute -top-24 -right-24 w-96 h-96 bg-royal/30 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 bg-white/10 border border-white/15 rounded-full px-3.5 py-1.5 text-xs font-semibold text-amber-300">
+            <i data-lucide="award" class="w-3.5 h-3.5"></i>
+            <span>IOE Consortium LLP • National Skill Assessment 2026–27</span>
+          </div>
+          <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight tracking-tight">
+            IOE National Skill Scholarship Entrance Test <span class="text-blue-400">(NSSET)</span>
+          </h1>
+          <p class="font-ml text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+            IOE Consortium LLP-യുടെ <strong class="text-white">10 സ്പെഷ്യലൈസ്ഡ് സ്കിൽ ഇൻസ്റ്റിറ്റ്യൂട്ടുകളിലേക്ക്</strong> മികച്ച വിദ്യാർത്ഥികളെ കണ്ടെത്താനും, <strong class="text-amber-300">75%–100% വരെ ട്യൂഷൻ ഫീസ് സ്കോളർഷിപ്പോടെ</strong> പ്രൊഫഷണൽ കോഴ്സുകൾ പഠിക്കാനുമുള്ള ദേശീയ അഭിരുചി പരീക്ഷ.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <button onclick="openRegisterModal(categories[0].id)" class="px-6 py-3.5 rounded-xl bg-royal hover:bg-blue-600 text-white font-bold shadow-lg shadow-blue-900/40 transition flex items-center gap-2 text-sm sm:text-base">
+              ഇപ്പോൾ രജിസ്റ്റർ ചെയ്യുക (Register Now)
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+            <button onclick="switchView('student')" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold transition flex items-center gap-2 text-sm sm:text-base">
+              <i data-lucide="log-in" class="w-4 h-4"></i>
+              Student Login Portal
+            </button>
+          </div>
+        </div>
+
+        <!-- Executive Snapshot Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white/5 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-7 space-y-5">
+            <div class="flex items-center justify-between border-b border-white/10 pb-3">
+              <span class="text-sm font-bold text-white">Examination Overview</span>
+              <span class="text-[11px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-2.5 py-0.5 rounded-full">Admissions Open</span>
+            </div>
+            <div class="grid grid-cols-2 gap-4 text-sm">
+              <div class="bg-white/5 p-3.5 rounded-xl border border-white/10">
+                <div class="text-slate-400 text-xs">Exam Pattern</div>
+                <div class="font-bold text-white mt-0.5">50 MCQs • 100 Marks</div>
+              </div>
+              <div class="bg-white/5 p-3.5 rounded-xl border border-white/10">
+                <div class="text-slate-400 text-xs">Duration</div>
+                <div class="font-bold text-white mt-0.5">60 Minutes</div>
+              </div>
+              <div class="bg-white/5 p-3.5 rounded-xl border border-white/10">
+                <div class="text-slate-400 text-xs">Negative Marking</div>
+                <div class="font-bold text-emerald-300 mt-0.5">No Negative Marks</div>
+              </div>
+              <div class="bg-white/5 p-3.5 rounded-xl border border-white/10">
+                <div class="text-slate-400 text-xs">Registration Fee</div>
+                <div class="font-bold text-amber-300 mt-0.5">₹499 – ₹999</div>
+              </div>
+            </div>
+            <div class="text-xs text-slate-300 flex items-center gap-2 pt-1">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+              <span>Every participant receives a QR-Verified Certificate &amp; Skill Report.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trust Metrics Strip -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-14 pt-8 border-t border-white/10 grid grid-cols-2 md:grid-cols-4 gap-6 text-center sm:text-left">
+        <div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-white">10</div>
+          <div class="text-xs sm:text-sm text-slate-400">Skill Categories</div>
+        </div>
+        <div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-white">39+</div>
+          <div class="text-xs sm:text-sm text-slate-400">Affiliated Centres</div>
+        </div>
+        <div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-amber-300">ISO 9001:2015</div>
+          <div class="text-xs sm:text-sm text-slate-400">Certified Quality Standard</div>
+        </div>
+        <div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-blue-400">Since 2019</div>
+          <div class="text-xs sm:text-sm text-slate-400">MCA &amp; MSME Registered</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 Examination Categories Grid -->
+    <section id="categories" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div class="max-w-2xl space-y-2">
+          <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-royal text-xs font-bold border border-blue-200 uppercase tracking-wider">10 Specialized Institutes</span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-navy tracking-tight">10 എക്സാമിനേഷൻ കാറ്റഗറികൾ</h2>
+          <p class="text-slate-600 text-sm sm:text-base">
+            ഏത് കാറ്റഗറിയിൽ ക്ലിക്ക് ചെയ്താലും സിലബസ്, പരീക്ഷാ രീതി, നേരിട്ടുള്ള രജിസ്ട്രേഷൻ സൗകര്യം എന്നിവ ലഭിക്കുന്നതാണ്.
+          </p>
+        </div>
+      </div>
+      <div id="categories-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4"></div>
+    </section>
+
+    <!-- 3-Tier Fee Structure & Scholarship Slabs -->
+    <section id="fees" class="py-16 sm:py-20 bg-slate-100 border-y border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
+        <!-- Pricing Cards -->
+        <div>
+          <div class="text-center max-w-2xl mx-auto mb-10 space-y-2">
+            <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider">Transparent Pricing</span>
+            <h2 class="text-2xl sm:text-4xl font-extrabold text-navy">ഫീസ് പ്ലാനുകൾ (₹499 – ₹999)</h2>
+            <p class="text-slate-600 text-sm sm:text-base">എല്ലാ പ്ലാനുകളിലും ഉറപ്പായ കോഴ്സ് ഫീസ് വൗച്ചറും QR-വെരിഫൈഡ് സർട്ടിഫിക്കറ്റും ഉൾപ്പെടുന്നു.</p>
+          </div>
+          <div class="grid md:grid-cols-3 gap-6 items-stretch">
+            <!-- Basic Pass -->
+            <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="text-xs font-bold text-slate-500 uppercase tracking-wider">Basic Pass</div>
+                <div class="mt-2 flex items-baseline gap-1">
+                  <span class="text-4xl font-extrabold text-navy">₹499</span>
+                  <span class="text-xs text-slate-500">/ 1 Category</span>
+                </div>
+                <p class="mt-2 text-xs text-slate-600">ഒരു പ്രത്യേക മേഖല മാത്രം ലക്ഷ്യം വെക്കുന്ന വിദ്യാർത്ഥികൾക്ക്.</p>
+                <ul class="mt-6 space-y-3 text-sm text-slate-700">
+                  <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> 1 Category NSSET Exam</li>
+                  <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> QR-Verified Certificate</li>
+                  <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> Basic Skill Aptitude Report</li>
+                  <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> <strong>₹1,000</strong> Course Fee Voucher</li>
+                </ul>
+              </div>
+              <button onclick="openRegisterModal(categories[0].id, 'basic')" class="mt-7 w-full py-3 rounded-xl bg-slate-100 hover:bg-navy hover:text-white text-navy font-bold transition text-sm">
+                Select Basic Pass
+              </button>
+            </div>
+
+            <!-- Smart Combo -->
+            <div class="bg-navy text-white rounded-2xl p-6 sm:p-7 border-2 border-amber-400 shadow-xl flex flex-col justify-between relative">
+              <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-amber-400 text-slate-950 font-extrabold text-[11px] px-3.5 py-1 rounded-full uppercase tracking-wider shadow">
+                Most Popular
+              </span>
+              <div>
+                <div class="text-xs font-bold text-blue-300 uppercase tracking-wider mt-1">Smart Combo</div>
+                <div class="mt-2 flex items-baseline gap-1">
+                  <span class="text-4xl font-extrabold text-white">₹749</span>
+                  <span class="text-xs text-slate-300">/ 2 Categories</span>
+                </div>
+                <p class="mt-2 text-xs text-slate-300">ഒന്നിലധികം കരിയർ മേഖലകളിൽ അഭിരുചി പരിശോധിക്കാൻ.</p>
+                <ul class="mt-6 space-y-3 text-sm text-slate-100">
+                  <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-amber-400 shrink-0 mt-0.5"></i> <strong>2 Categories</strong> NSSET Exams</li>
+                  <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-amber-400 shrink-0 mt-0.5"></i> Detailed Career Analysis Report</li>
+                  <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-amber-400 shrink-0 mt-0.5"></i> 2-hr Live Orientation Workshop</li>
+                  <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-amber-400 shrink-0 mt-0.5"></i> <strong>₹2,000</strong> Course Fee Voucher</li>
+                </ul>
+              </div>
+              <button onclick="openRegisterModal(categories[0].id, 'smart')" class="mt-7 w-full py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold transition text-sm">
+                Select Smart Combo
+              </button>
+            </div>
+
+            <!-- Pro Career Pass -->
+            <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="text-xs font-bold text-royal uppercase tracking-wider">Pro Career Pass</div>
+                <div class="mt-2 flex items-baseline gap-1">
+                  <span class="text-4xl font-extrabold text-navy">₹999</span>
+                  <span class="text-xs text-slate-500">/ Up to 3 Categories</span>
+                </div>
+                <p class="mt-2 text-xs text-slate-600">വിദഗ്ധ മെൻ്റർഷിപ്പും 1-on-1 കൗൺസിലിംഗും വേണ്ടവർക്ക്.</p>
+                <ul class="mt-6 space-y-3 text-sm text-slate-700">
+                  <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> <strong>Up to 3 Categories</strong></li>
+                  <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> 1-on-1 Career Counselling</li>
+                  <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> Priority Scholarship Interview</li>
+                  <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> <strong>₹3,000</strong> Course Fee Voucher</li>
+                </ul>
+              </div>
+              <button onclick="openRegisterModal(categories[0].id, 'pro')" class="mt-7 w-full py-3 rounded-xl bg-royal hover:bg-blue-800 text-white font-bold transition text-sm">
+                Select Pro Career Pass
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scholarship Slabs Table -->
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="p-6 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h3 class="text-xl sm:text-2xl font-extrabold text-navy">സ്കോളർഷിപ്പ് സ്ലാബുകൾ (Scholarship Slabs)</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Applies to tuition fees only. Valid for 30–45 days after result declaration.</p>
+            </div>
+            <span class="self-start sm:self-center text-xs font-bold bg-emerald-50 text-emerald-700 border border-emer
